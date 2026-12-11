@@ -1,0 +1,18 @@
+@import "tailwindcss";
+:root{--bg:#FAF8F3;--ink:#0A0A0A;--mut:#55534E;--soft:#EFEBE1;--acc:#1F3FD6}
+@theme inline{--color-bg:var(--bg);--color-ink:var(--ink);--color-mut:var(--mut);--color-soft:var(--soft);--color-acc:var(--acc);
+ --font-serif:Georgia,"Times New Roman",serif;--font-sans:"Helvetica Neue",Helvetica,Arial,sans-serif}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-sans);font-size:17px;line-height:1.6}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@layer components{
+.btn{display:inline-block;white-space:nowrap;padding:.85rem 1.5rem;font-weight:600;font-size:15px;border:1px solid var(--ink);transition:background .2s,color .2s}
+.btn-p{background:var(--ink);color:#fff}.btn-p:hover{background:var(--acc);border-color:var(--acc)}
+.btn-s:hover{background:var(--ink);color:#fff}
+.kick{font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:700}
+.h-serif{font-family:var(--font-serif);font-weight:400;letter-spacing:-.02em;line-height:1.05}
+.wrap{max-width:1280px;margin:0 auto;padding:0 32px}@media(max-width:560px){.wrap{padding:0 20px}}
+}
+@keyframes grow{from{transform:scaleY(0)}}
+.bar-grow{transform-origin:bottom;animation:grow .9s ease both}
