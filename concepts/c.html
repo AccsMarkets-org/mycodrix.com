@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CODRIX — Concept C · AI Growth Intelligence</title><meta name="robots" content="noindex">
+<style>
+:root{--bg:#07060F;--s:#100E1F;--s2:#171433;--v:#8B5CF6;--b:#3B82F6;--t:#ECEBFA;--mut:#9A98B8;--line:rgba(167,139,250,.18)}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{background:var(--bg);color:var(--t);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(50% 40% at 70% 0%,rgba(139,92,246,.25),transparent 70%),radial-gradient(40% 40% at 10% 30%,rgba(59,130,246,.14),transparent 70%);pointer-events:none;z-index:-1}
+a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid #C4B5FD;outline-offset:3px}.c{max-width:1200px;margin:auto;padding:0 24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;color:#000;padding:8px;z-index:99}
+.bar{text-align:center;font-size:13px;padding:8px;color:var(--mut);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:20;background:rgba(7,6,15,.75);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:26px;height:66px}.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.16em;font-size:15px}.logo img{width:28px;filter:hue-rotate(35deg)}
+nav ul{display:flex;gap:22px;list-style:none;padding:0;font-size:14px;color:var(--mut)}nav a:hover{color:#fff}.sp{flex:1}
+.btn{display:inline-flex;padding:12px 20px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid var(--line);transition:.2s}
+.btn.p{background:linear-gradient(90deg,var(--v),var(--b));border:0;color:#fff;box-shadow:0 10px 40px -10px var(--v)}.btn.p:hover{filter:brightness(1.12)}.btn.s:hover{border-color:#C4B5FD}.btn.sm{padding:9px 16px;font-size:14px}
+.tog{display:none;background:none;border:1px solid var(--line);color:#fff;border-radius:999px;padding:8px 14px}
+.hero{padding:84px 0 64px;text-align:center}.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:#C4B5FD;background:rgba(139,92,246,.08)}
+.dot{width:7px;height:7px;border-radius:50%;background:#A78BFA;animation:pl 2s infinite}@keyframes pl{50%{opacity:.3}}
+h1{font-size:clamp(38px,6.4vw,82px);line-height:1.02;letter-spacing:-.035em;margin:22px auto;max-width:15ch}h1 em{font-style:normal;background:linear-gradient(90deg,#C4B5FD,#60A5FA);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);font-size:19px;max-width:620px;margin:auto}.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:30px 0 14px}.pr{color:var(--mut);font-size:14px}.pr b{color:#fff;font-size:20px}
+.viz{margin:52px auto 0;max-width:980px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(180deg,rgba(23,20,51,.9),rgba(16,14,31,.9));padding:18px;text-align:left;box-shadow:0 50px 100px -50px var(--v)}
+.vt{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);padding:4px 8px 12px}.vt .tg{border:1px dashed #C4B5FD;color:#C4B5FD;border-radius:999px;padding:2px 10px}
+.vg{display:grid;grid-template-columns:1.5fr 1fr;gap:14px}svg{width:100%;height:auto;display:block;background:rgba(7,6,15,.5);border:1px solid var(--line);border-radius:14px}
+.q{background:rgba(7,6,15,.5);border:1px solid var(--line);border-radius:14px;padding:16px;font-size:14px}.q small{color:var(--mut);display:block;margin-bottom:6px}.q .a{background:rgba(139,92,246,.1);border-radius:10px;padding:10px;margin-bottom:10px;color:#DDD6FE}.q .a b{color:#fff}
+.nd{animation:fl 6s ease-in-out infinite}.nd:nth-child(2n){animation-delay:-2s}.nd:nth-child(3n){animation-delay:-4s}@keyframes fl{50%{transform:translateY(-4px)}}
+section{padding:88px 0}h2{font-size:clamp(28px,3.8vw,46px);letter-spacing:-.025em;line-height:1.12;margin:10px 0 14px}.eb{color:#A78BFA;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}.sub{color:var(--mut);max-width:600px}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:40px}.bc{background:linear-gradient(180deg,var(--s2),var(--s));border:1px solid var(--line);border-radius:20px;padding:26px;grid-column:span 2;transition:.25s}.bc:hover{border-color:#A78BFA;transform:translateY(-3px)}.bc.w{grid-column:span 3}.bc h3{margin-bottom:6px}.bc p{color:var(--mut);font-size:14.5px}
+.pk{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}.pc{background:var(--s);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column}.pc.f{background:linear-gradient(180deg,var(--s2),var(--s));border-color:#A78BFA;box-shadow:0 30px 70px -35px var(--v)}
+.amt{font-size:38px;font-weight:700;margin:8px 0}.amt small{font-size:14px;color:var(--mut);font-weight:400}.pc ul{list-style:none;padding:0;color:var(--mut);font-size:14px;flex:1;margin:12px 0 22px}.pc li{padding:5px 0 5px 22px;position:relative}.pc li:before{content:"◆";font-size:9px;position:absolute;left:2px;top:10px;color:#A78BFA}
+.note{color:var(--mut);font-size:13px;margin-top:20px}
+footer{border-top:1px solid var(--line);padding:52px 0 30px;color:var(--mut);font-size:14px}.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}footer ul{list-style:none;padding:0}footer li{padding:3px 0}footer h4{color:#fff;margin-bottom:8px}.legal{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px}
+@media(max-width:980px){.vg{grid-template-columns:1fr}.bento{grid-template-columns:1fr 1fr}.bc,.bc.w{grid-column:span 1}.pk{grid-template-columns:1fr 1fr}.fg{grid-template-columns:1fr 1fr}
+nav{position:absolute;top:66px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);display:none;padding:16px 24px}nav[data-open=true]{display:block}nav ul{flex-direction:column;gap:14px}.tog{display:block}.dsk{display:none}}
+@media(max-width:560px){.bento,.pk,.fg{grid-template-columns:1fr}.hero{padding:48px 0 40px}section{padding:56px 0}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a><div class="bar">Concept preview · placeholder announcement bar (admin-configurable)</div>
+<header><div class="c nav"><a class="logo" href="#"><img src="assets/symbol.svg" alt="">CODRIX</a>
+<nav id="nav" aria-label="Primary"><ul><li><a href="#services">Services</a></li><li><a href="#">Industries</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#">Free Tools</a></li><li><a href="#">Resources</a></li><li><a href="#">Company</a></li><li><a href="#">Contact</a></li></ul></nav>
+<span class="sp"></span><a class="btn s sm dsk" href="#">Client Login</a><a class="btn p sm dsk" href="#">Get Free SEO Audit</a><button class="tog" data-nav-toggle aria-controls="nav" aria-expanded="false">Menu</button></div></header>
+<main id="main"><div class="hero"><div class="c"><span class="pill"><span class="dot"></span>SEO + AI search, engineered</span>
+<h1>Turn Search Visibility Into <em>Business Growth.</em></h1>
+<p class="lead">Data-driven SEO, digital marketing and intelligent growth strategies built to help ambitious businesses reach their next level.</p>
+<div class="cta"><a class="btn p" href="#">Get Your Free SEO Audit</a><a class="btn s" href="#pricing">Explore Pricing</a></div><p class="pr">Transparent pricing from <b>$500/month</b></p>
+<div class="viz" role="img" aria-label="Illustrative search intelligence graph connecting a brand to topics and an example AI answer. Not real data."><div class="vt"><span>Search intelligence map</span><span class="tg">ILLUSTRATIVE</span></div>
+<div class="vg"><svg id="g" viewBox="0 0 520 300" aria-hidden="true"></svg>
+<div class="q"><small>Example query (illustrative)</small><div class="a"><b>“best local dentist near me”</b></div><small>How an answer engine may assemble sources</small><div class="a">Entities · reviews · structured data · topical authority</div><small>Citations are never guaranteed.</small></div></div></div></div></div>
+<section id="services"><div class="c"><span class="eb">Services</span><h2>One growth system across search and AI answers.</h2><p class="sub">Technical rigor, original content and transparent measurement.</p>
+<div class="bento"><a class="bc w" href="#"><h3>Search Engine Optimization</h3><p>Technical, local, e-commerce, enterprise and international SEO with clear reporting.</p></a><a class="bc w" href="#"><h3>AI Search Optimization</h3><p>GEO, AEO and entity work to help answer engines understand your brand. No guaranteed citations.</p></a>
+<a class="bc" href="#"><h3>Paid Advertising</h3><p>Google, Meta, Microsoft, TikTok, LinkedIn.</p></a><a class="bc" href="#"><h3>Content &amp; Email</h3><p>Editorial-grade content and lifecycle marketing.</p></a><a class="bc" href="#"><h3>Design &amp; Development</h3><p>Fast, accessible, conversion-led websites.</p></a></div></div></section>
+<section id="pricing"><div class="c"><span class="eb">SEO packages</span><h2>Transparent monthly pricing.</h2><p class="sub">Proposed defaults, editable. Taxes and third-party costs excluded.</p>
+<div class="pk"><div class="pc"><h3>Essential</h3><div class="amt">$500<small>/mo</small></div><ul><li>SEO audit</li><li>25 keywords</li><li>5 pages / mo</li><li>Monthly report</li></ul><a class="btn s" href="#">Choose</a></div>
+<div class="pc f"><h3>Growth</h3><div class="amt">$999<small>/mo</small></div><ul><li>75 keywords</li><li>10 pages · 2 articles</li><li>Advanced technical</li><li>Basic AI search</li></ul><a class="btn p" href="#">Choose</a></div>
+<div class="pc"><h3>Scale</h3><div class="amt">$1,999<small>/mo</small></div><ul><li>150 keywords</li><li>20 pages · 4 articles</li><li>Advanced AI search</li><li>Account manager</li></ul><a class="btn s" href="#">Choose</a></div>
+<div class="pc"><h3>Authority</h3><div class="amt">$3,499<small>/mo</small></div><ul><li>300 keywords</li><li>40 pages · 8 articles</li><li>Weekly reporting</li><li>Enterprise: custom quote</li></ul><a class="btn s" href="#">Choose</a></div></div>
+<p class="note">No guarantee of rankings, traffic, leads, citations or revenue.</p></div></section></main>
+<footer><div class="c"><div class="fg"><div><a class="logo" href="#" style="color:#fff"><img src="assets/symbol.svg" alt="">CODRIX</a><p style="margin-top:12px;max-width:280px">Digital growth, precisely engineered.</p></div><div><h4>Services</h4><ul><li>SEO</li><li>AI Search</li><li>Paid Ads</li><li>Web Design</li></ul></div><div><h4>Company</h4><ul><li>About</li><li>Company Verification</li><li>Careers</li><li>Contact</li></ul></div><div><h4>Legal</h4><ul><li>Terms</li><li>Privacy</li><li>Cookies</li><li>Refunds</li></ul></div></div>
+<p class="legal">CODRIX LTD · Company no. 17415775 (pending verification) · Registered office: Office 1667, 85 Dunstall Hill, Wolverhampton, WV6 0SR, United Kingdom. The registered office is not a customer-facing office.</p></div></footer>
+<script src="assets/common.js"></script>
+<script>
+const N=[[260,150,'Brand',16],[110,70,'Entities',9],[420,60,'Topics',9],[90,220,'Reviews',8],[430,230,'Schema',8],[260,40,'Content',8],[260,265,'Links',8]];
+let h='';N.slice(1).forEach(n=>h+=`<line x1="260" y1="150" x2="${n[0]}" y2="${n[1]}" stroke="#8B5CF6" stroke-opacity=".45"/>`);
+N.forEach((n,i)=>h+=`<g class="nd"><circle cx="${n[0]}" cy="${n[1]}" r="${n[3]}" fill="${i?'#171433':'#8B5CF6'}" stroke="#C4B5FD" stroke-width="2"/><text x="${n[0]}" y="${n[1]+(i?n[3]+16:-24)}" text-anchor="middle" fill="#DDD6FE" font-size="12">${n[2]}</text></g>`);
+document.getElementById('g').innerHTML=h;</script></body></html>

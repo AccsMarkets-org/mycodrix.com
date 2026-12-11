@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CODRIX — Concept A · Premium Technology Agency</title>
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#080D1A;--g:#111827;--g2:#182036;--blue:#4169FF;--cy:#35D8F2;--w:#F7F8FC;--mut:#94A3B8;--line:rgba(148,163,184,.16);--r:14px}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{background:var(--bg);color:var(--w);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+.c{max-width:1200px;margin:auto;padding:0 24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;color:#000;padding:8px;z-index:99}
+.bar{background:var(--g);font-size:13px;text-align:center;padding:8px 16px;color:var(--mut);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:20;background:rgba(8,13,26,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:28px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.14em;font-size:15px}.logo img{width:30px}
+nav ul{display:flex;gap:22px;list-style:none;padding:0;font-size:14px;color:var(--mut)}nav a:hover{color:var(--w)}
+.sp{flex:1}.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid var(--line);transition:.2s}
+.btn.p{background:var(--blue);border-color:var(--blue);color:#fff;box-shadow:0 8px 28px -8px var(--blue)}.btn.p:hover{background:#5a7dff;transform:translateY(-1px)}
+.btn.s:hover{border-color:var(--cy);color:var(--cy)}.btn.sm{padding:9px 14px;font-size:14px}
+.tog{display:none;background:none;border:1px solid var(--line);color:var(--w);border-radius:8px;padding:8px 12px}
+.hero{padding:88px 0 72px;background:radial-gradient(60% 50% at 80% 10%,rgba(65,105,255,.22),transparent 70%)}
+.grid2>*{min-width:0}.grid2{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.eyebrow{color:var(--cy);font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+h1{font-size:clamp(36px,5.4vw,66px);line-height:1.05;letter-spacing:-.03em;margin:16px 0 20px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--blue),var(--cy));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);font-size:18px;max-width:560px}.cta{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 18px}
+.price{color:var(--mut);font-size:14px}.price b{color:var(--w);font-size:20px}
+.panel{background:linear-gradient(180deg,var(--g2),var(--g));border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 40px 80px -40px #000}
+.ph{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mut);margin-bottom:12px}
+.tag{border:1px dashed var(--cy);color:var(--cy);border-radius:999px;padding:2px 10px;font-size:11px;letter-spacing:.06em}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}.kpi{background:rgba(8,13,26,.6);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.kpi small{color:var(--mut);display:block;font-size:11px}.kpi b{font-size:20px}
+svg.chart{width:100%;height:auto;display:block}
+.line{stroke-dasharray:1200;stroke-dashoffset:1200;animation:d 2.2s .2s ease forwards}@keyframes d{to{stroke-dashoffset:0}}
+section{padding:84px 0}h2{font-size:clamp(28px,3.6vw,42px);letter-spacing:-.02em;line-height:1.15;margin:10px 0 14px}.sub{color:var(--mut);max-width:620px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.card{background:var(--g);border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:.25s}.card:hover{border-color:var(--blue);transform:translateY(-3px)}
+.card h3{font-size:18px;margin:12px 0 6px}.card p{color:var(--mut);font-size:14px}.ic{width:38px;height:38px;border-radius:10px;background:rgba(65,105,255,.14);display:grid;place-items:center;color:var(--cy);font-weight:700}
+.alt{background:var(--g)}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px;counter-reset:s}
+.step{border-top:2px solid var(--blue);padding-top:16px}.step:before{counter-increment:s;content:"0" counter(s);color:var(--cy);font-weight:700}.step h3{margin:6px 0}.step p{color:var(--mut);font-size:14px}
+.pk{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}.pc{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column}
+.pc.f{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue),0 30px 60px -30px var(--blue)}.pc h3{font-size:18px}.amt{font-size:38px;font-weight:700;margin:8px 0}.amt small{font-size:14px;color:var(--mut);font-weight:400}
+.pc ul{padding:0;list-style:none;color:var(--mut);font-size:14px;margin:14px 0 22px;flex:1}.pc li{padding:5px 0 5px 22px;position:relative}.pc li:before{content:"✓";position:absolute;left:0;color:var(--cy)}
+.note{color:var(--mut);font-size:13px;margin-top:20px}
+footer{border-top:1px solid var(--line);padding:56px 0 32px;color:var(--mut);font-size:14px}.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+footer h4{color:var(--w);font-size:14px;margin-bottom:10px}footer li{list-style:none;padding:3px 0}footer ul{padding:0}.legal{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px}
+@media(max-width:980px){.grid2{grid-template-columns:1fr}.cards,.pk,.steps{grid-template-columns:repeat(2,1fr)}.fg{grid-template-columns:1fr 1fr}nav{position:absolute;top:68px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);display:none;padding:16px 24px}nav[data-open=true]{display:block}nav ul{flex-direction:column;gap:14px}.tog{display:block}.dsk{display:none}}
+@media(max-width:560px){.cards,.pk,.steps,.fg{grid-template-columns:1fr}.hero{padding:48px 0}section{padding:56px 0}.kpis{grid-template-columns:1fr 1fr 1fr;gap:6px}.kpi{padding:8px}.kpi b{font-size:14px}.panel{padding:14px}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="bar">Concept preview · placeholder announcement bar (admin-configurable)</div>
+<header><div class="c nav">
+<a class="logo" href="#"><img src="assets/symbol.svg" alt="">CODRIX</a>
+<nav id="nav" aria-label="Primary"><ul><li><a href="#services">Services</a></li><li><a href="#">Industries</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#">Free Tools</a></li><li><a href="#">Resources</a></li><li><a href="#">Company</a></li><li><a href="#">Contact</a></li></ul></nav>
+<span class="sp"></span><a class="btn s sm dsk" href="#">Client Login</a><a class="btn p sm dsk" href="#">Get Free SEO Audit</a>
+<button class="tog" data-nav-toggle aria-controls="nav" aria-expanded="false">Menu</button></div></header>
+<main id="main">
+<div class="hero"><div class="c grid2"><div>
+<span class="eyebrow">Engineered for Digital Growth</span>
+<h1>Turn Search Visibility Into <em>Business Growth.</em></h1>
+<p class="lead">Data-driven SEO, digital marketing and intelligent growth strategies built to help ambitious businesses reach their next level.</p>
+<div class="cta"><a class="btn p" href="#">Get Your Free SEO Audit →</a><a class="btn s" href="#pricing">Explore Pricing</a></div>
+<p class="price">Transparent pricing from <b>$500/month</b> · no hidden setup assumptions</p></div>
+<div class="panel" role="img" aria-label="Illustrative chart of organic traffic rising over twelve months. Not real client data.">
+<div class="ph"><span>Organic performance · 12 months</span><span class="tag">ILLUSTRATIVE DATA</span></div>
+<svg class="chart" id="ch" viewBox="0 0 520 240" aria-hidden="true"></svg>
+<div class="kpis"><div class="kpi"><small>Organic sessions</small><b>▲ 5.2×</b></div><div class="kpi"><small>Keywords top 10</small><b>▲ 184</b></div><div class="kpi"><small>Conversions</small><b>▲ 3.1×</b></div></div>
+<p class="note" style="margin-top:10px">Demonstration only. Not a result achieved for any client and not a forecast.</p></div></div></div>
+
+<section id="services"><div class="c"><span class="eyebrow">Services</span><h2>Everything search-led growth needs, in one engineered system.</h2><p class="sub">Four disciplines, one measurement framework.</p>
+<div class="cards">
+<a class="card" href="#"><div class="ic">S</div><h3>SEO</h3><p>Technical, local, e-commerce and enterprise SEO with transparent reporting.</p></a>
+<a class="card" href="#"><div class="ic">AI</div><h3>AI Search Optimization</h3><p>GEO and AEO work that improves how your brand is understood by answer engines. No guaranteed citations.</p></a>
+<a class="card" href="#"><div class="ic">P</div><h3>Paid Advertising</h3><p>Google, Meta, Microsoft, TikTok and LinkedIn campaigns with tracked conversions.</p></a>
+<a class="card" href="#"><div class="ic">D</div><h3>Design &amp; Development</h3><p>Fast, accessible websites and landing pages built for conversion.</p></a></div></div></section>
+
+<section class="alt"><div class="c"><span class="eyebrow">How CODRIX works</span><h2>A measurable process, not a black box.</h2>
+<div class="steps"><div class="step"><h3>Audit</h3><p>Technical, content and competitor baseline.</p></div><div class="step"><h3>Strategy</h3><p>Priorities mapped to business goals.</p></div><div class="step"><h3>Execute</h3><p>Monthly deliverables tracked in your portal.</p></div><div class="step"><h3>Report</h3><p>Plain-language reporting with data freshness shown.</p></div></div></div></section>
+
+<section id="pricing"><div class="c"><span class="eyebrow">SEO packages</span><h2>Clear monthly pricing.</h2><p class="sub">Proposed default deliverables, editable by admin. Excludes taxes and third-party costs.</p>
+<div class="pk">
+<div class="pc"><h3>Essential</h3><div class="amt">$500<small>/mo</small></div><ul><li>SEO audit</li><li>25 tracked keywords</li><li>5 pages optimized / mo</li><li>Monthly report + dashboard</li></ul><a class="btn s" href="#">Choose Essential</a></div>
+<div class="pc f"><h3>Growth</h3><div class="amt">$999<small>/mo</small></div><ul><li>75 tracked keywords</li><li>10 pages / mo · 2 articles</li><li>Advanced technical SEO</li><li>Basic AI search optimization</li></ul><a class="btn p" href="#">Choose Growth</a></div>
+<div class="pc"><h3>Scale</h3><div class="amt">$1,999<small>/mo</small></div><ul><li>150 tracked keywords</li><li>20 pages / mo · 4 articles</li><li>Advanced AI search</li><li>Dedicated account manager</li></ul><a class="btn s" href="#">Choose Scale</a></div>
+<div class="pc"><h3>Authority</h3><div class="amt">$3,499<small>/mo</small></div><ul><li>300 tracked keywords</li><li>40 pages / mo · 8 articles</li><li>Weekly reporting</li><li>Enterprise: custom quote</li></ul><a class="btn s" href="#">Choose Authority</a></div></div>
+<p class="note">No guarantee of rankings, traffic, leads or revenue. Recurring charges, renewal dates and cancellation terms are shown before payment.</p></div></section></main>
+
+<footer><div class="c"><div class="fg"><div><a class="logo" href="#" style="color:var(--w)"><img src="assets/symbol.svg" alt="">CODRIX</a><p style="margin-top:12px;max-width:280px">Digital growth, precisely engineered.</p></div>
+<div><h4>Services</h4><ul><li>SEO</li><li>AI Search</li><li>Paid Ads</li><li>Web Design</li></ul></div><div><h4>Company</h4><ul><li>About</li><li>Company Verification</li><li>Careers</li><li>Contact</li></ul></div><div><h4>Legal</h4><ul><li>Terms</li><li>Privacy</li><li>Cookies</li><li>Refunds</li></ul></div></div>
+<p class="legal">CODRIX LTD · Company no. 17415775 (pending verification) · Registered office: Office 1667, 85 Dunstall Hill, Wolverhampton, WV6 0SR, United Kingdom. The registered office is not a customer-facing office.</p></div></footer>
+<script src="assets/common.js"></script>
+<script>
+const p=CX.path(520,240,24),d=p.map((q,i)=>(i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)).join(' ');
+document.getElementById('ch').innerHTML=`<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4169FF" stop-opacity=".45"/><stop offset="1" stop-color="#4169FF" stop-opacity="0"/></linearGradient></defs>`+
+[60,120,180].map(y=>`<line x1="24" x2="496" y1="${y}" y2="${y}" stroke="#94A3B8" stroke-opacity=".15"/>`).join('')+
+`<path d="${d} L496 216 L24 216Z" fill="url(#g)"/><path class="line" d="${d}" fill="none" stroke="#35D8F2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`+
+p.map(q=>`<circle cx="${q[0]}" cy="${q[1]}" r="3.5" fill="#080D1A" stroke="#35D8F2" stroke-width="2"/>`).join('');
+</script></body></html>

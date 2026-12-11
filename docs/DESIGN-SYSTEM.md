@@ -1,0 +1,2 @@
+# Design system (outline — full build in Phase 2)
+Tokens (color, type scale, spacing 4px base, radii, shadows, motion), 12-col grid, containers 1200/1280, component list per master brief (buttons → pricing components), dark/light themes, WCAG 2.2 AA target. Concept previews already implement: skip link, visible focus rings, reduced-motion handling, accessible mobile nav toggle (aria-expanded/controls).
